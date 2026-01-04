@@ -1,0 +1,1194 @@
+/* ========================================
+   SITE TÂNIA PODOLOGIA - ARQUIVO CSS RESPONSIVO
+   ⚠️ COR PRINCIPAL DA MARCA: #F0C9C9 (Rosa)
+   ======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ⚠️ PALETA DE CORES - Rosa como destaque principal */
+:root {
+    --primary-pink: #F0C9C9;
+    --dark-pink: #E5B5B5;
+    --primary-green: #8FBC8F;
+    --light-green: #E8F5E9;
+    --beige: #F5F5DC;
+    --white: #FFFFFF;
+    --text-dark: #333333;
+    --text-light: #666666;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--text-dark);
+    line-height: 1.6;
+}
+
+
+/* ========================================
+   HEADER E NAVEGAÇÃO
+   ======================================== */
+header {
+    background: var(--white);
+    padding: 1rem 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(240, 201, 201, 0.3);
+}
+
+nav {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 2rem;
+}
+
+.logo {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+}
+
+.logo-main {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #57655B;
+    line-height: 1.2;
+}
+
+.logo-slogan {
+    font-size: 0.85rem;
+    font-weight: 300;
+    color: var(--text-light);
+    font-style: italic;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--text-dark);
+    font-weight: 400;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--primary-pink);
+}
+
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    gap: 5px;
+}
+
+.menu-toggle span {
+    width: 25px;
+    height: 3px;
+    background: var(--primary-pink);
+    border-radius: 3px;
+    transition: 0.3s;
+}
+
+/* ========================================
+   HERO SECTION - DESKTOP (ORIGINAL)
+   ======================================== */
+.hero {
+    margin-top: 80px;
+    background: linear-gradient(135deg, var(--primary-pink), var(--beige));
+    padding: 5rem 2rem;
+    text-align: center;
+}
+
+.hero-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    flex-wrap: wrap;
+}
+
+.hero-text {
+    flex: 1;
+    min-width: 300px;
+    text-align: left;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    color: var(--text-dark);
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    color: var(--text-light);
+    margin-bottom: 2rem;
+}
+
+.hero-image {
+    flex: 1;
+    min-width: 300px;
+    display: flex;
+    justify-content: center;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(240, 201, 201, 0.4);
+}
+
+.cta-button {
+    display: inline-block;
+    background: var(--primary-pink);
+    color: var(--text-dark);
+    padding: 1rem 2.5rem;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: transform 0.3s, box-shadow 0.3s;
+    box-shadow: 0 5px 15px rgba(240, 201, 201, 0.5);
+}
+
+.cta-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(240, 201, 201, 0.6);
+    background: var(--dark-pink);
+}
+
+/* ========================================
+   BENEFITS
+   ======================================== */
+.benefits {
+    padding: 4rem 2rem;
+    background: var(--white);
+}
+
+.benefits-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.benefit-card {
+    text-align: center;
+    padding: 2rem;
+    background: var(--primary-pink);
+    border-radius: 15px;
+    transition: transform 0.3s;
+}
+
+.benefit-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(240, 201, 201, 0.4);
+}
+
+.benefit-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    color: var(--text-dark);
+}
+
+.benefit-card h3 {
+    color: var(--text-dark);
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
+/* ========================================
+   SECTIONS GERAIS - DESKTOP (ORIGINAL)
+   ======================================== */
+section {
+    padding: 5rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+section:nth-child(even) {
+    background: var(--beige);
+}
+
+h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    color: var(--text-dark);
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+.services-intro,
+.space-intro,
+.before-after-intro {
+    text-align: center;
+    color: var(--text-light);
+    font-size: 1.1rem;
+    margin-bottom: 3rem;
+}
+
+/* ========================================
+   ABOUT - SOBRE
+   ======================================== */
+#about {
+    background: var(--primary-pink);
+}
+
+.about-content {
+    display: flex;
+    gap: 3rem;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.about-image {
+    flex: 1;
+    min-width: 280px;
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+.about-text {
+    flex: 1;
+    min-width: 280px;
+}
+
+.about-text p {
+    margin-bottom: 1.5rem;
+    color: var(--text-dark);
+}
+
+.certifications {
+    margin-top: 2rem;
+}
+
+.certifications h3 {
+    color: var(--text-dark);
+    margin-bottom: 1rem;
+}
+
+.certifications ul {
+    list-style: none;
+}
+
+.certifications li {
+    padding: 0.5rem 0;
+    padding-left: 1.5rem;
+    position: relative;
+    color: var(--text-dark);
+}
+
+.certifications li:before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: var(--primary-green);
+    font-weight: bold;
+}
+
+/* ========================================
+   SERVICES - SERVIÇOS
+   ======================================== */
+#services {
+    background: var(--light-green);
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.service-card {
+    background: var(--white);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+    cursor: pointer;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(240, 201, 201, 0.4);
+}
+
+.service-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.service-content {
+    padding: 1.5rem;
+}
+
+.service-content h3 {
+    color: var(--text-dark);
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+}
+
+.service-content p {
+    color: var(--text-light);
+    margin-bottom: 1rem;
+    font-size: 0.95rem;
+}
+
+.service-price {
+    font-weight: 600;
+    color: var(--primary-pink);
+    font-size: 1.2rem;
+}
+
+.btn-saiba-mais {
+    background: var(--primary-pink);
+    color: var(--text-dark);
+    border: none;
+    padding: 0.7rem 1.5rem;
+    border-radius: 25px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s;
+    margin-top: 0.5rem;
+    width: 100%;
+}
+
+.btn-saiba-mais:hover {
+    background: var(--dark-pink);
+    transform: scale(1.05);
+}
+
+/* ========================================
+   ANTES E DEPOIS SLIDER - DESKTOP ATUALIZADO
+   ======================================== */
+#before-after {
+    background: var(--primary-pink);
+}
+
+.slider-container {
+    position: relative;
+    margin: 0 auto;
+    max-width: 600px;
+    padding: 0 50px;
+}
+
+.slider-wrapper {
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+.slider-track {
+    display: flex;
+    transition: transform 0.5s ease;
+}
+
+.slide {
+    min-width: 100%;
+    padding: 0.4rem;
+}
+
+.comparison-container {
+    display: flex;
+    background: var(--white);
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    padding: 0.6rem 1rem;
+    gap: 0.6rem;
+}
+
+.comparison-side {
+    flex: 1;
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.comparison-side img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+.comparison-label {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.comparison-label.before {
+    background: rgba(255, 0, 0, 0.8);
+    color: white;
+}
+
+.comparison-label.after {
+    background: rgba(0, 200, 0, 0.8);
+    color: white;
+}
+
+.slide-caption {
+    text-align: center;
+    font-weight: 500;
+    color: var(--text-dark);
+    font-size: 1rem;
+    margin-top: 0.35rem;
+}
+
+.slider-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: var(--white);
+    border: none;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    transition: all 0.3s;
+    z-index: 10;
+}
+
+.slider-btn:hover {
+    background: var(--primary-pink);
+    transform: translateY(-50%) scale(1.1);
+}
+
+.prev-btn {
+    left: 0;
+}
+
+.next-btn {
+    right: 0;
+}
+
+.slider-dots {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 2rem;
+    flex-wrap: wrap;
+}
+
+.dot {
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.5);
+    cursor: pointer;
+    transition: all 0.3s;
+    width: 10px;
+    height: 10px;
+}
+
+.dot.active {
+    background: var(--white);
+    border-radius: 10px;
+    width: 24px;
+}
+
+/* ========================================
+   NOSSO ESPAÇO - GALERIA - DESKTOP ATUALIZADO
+   ======================================== */
+#space {
+    background: var(--beige);
+}
+
+.space-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+    margin-top: 2rem;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.gallery-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.gallery-item:hover {
+    transform: scale(1.05);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.gallery-caption {
+    display: none;
+}
+
+/* ========================================
+   TESTIMONIALS - DEPOIMENTOS
+   ======================================== */
+#depoimentos {
+    background: var(--white);
+}
+
+.testimonials-container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.testimonial-card {
+    background: var(--primary-pink);
+    padding: 2rem;
+    border-radius: 15px;
+    margin-bottom: 2rem;
+    box-shadow: 0 5px 20px rgba(240, 201, 201, 0.3);
+}
+
+.testimonial-header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.testimonial-avatar {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.testimonial-name {
+    font-weight: 600;
+    color: var(--text-dark);
+}
+
+.testimonial-text {
+    color: var(--text-dark);
+    font-style: italic;
+}
+
+.stars {
+    color: #FFD700;
+    margin-top: 0.5rem;
+}
+
+.google-reviews {
+    margin-top: 3rem;
+    text-align: center;
+}
+
+.google-reviews h3 {
+    color: var(--text-dark);
+    margin-bottom: 2rem;
+}
+
+/* ========================================
+   CONTACT - CONTATO - DESKTOP ATUALIZADO
+   ======================================== */
+#contact {
+    background: var(--light-green);
+}
+
+.contact-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 3rem;
+}
+
+.contact-info {
+    background: var(--white);
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.contact-item {
+    margin-bottom: 1.5rem;
+}
+
+.contact-item h3 {
+    color: #57655B;
+    margin-bottom: 0.5rem;
+    font-size: 1.2rem;
+}
+
+.contact-item p {
+    color: var(--text-light);
+    word-break: break-word;
+}
+
+.contact-item a {
+    color: #7b9b84;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+    word-break: break-word;
+}
+
+.contact-item a:hover {
+    color: var(--dark-pink);
+}
+
+.map-container {
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    min-height: 300px;
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 400px;
+    border: none;
+}
+
+/* ========================================
+   FOOTER
+   ======================================== */
+footer {
+    background: var(--primary-pink);
+    color: var(--text-dark);
+    text-align: center;
+    padding: 2rem;
+}
+
+footer p {
+    margin: 0.5rem 0;
+}
+
+/* ========================================
+   WHATSAPP E INSTAGRAM FLOAT BUTTONS - VERSÃO CORRIGIDA
+   ======================================== */
+.whatsapp-float,
+.instagram-float {
+    position: fixed !important;
+    width: 60px;
+    height: 60px;
+    right: 40px !important;
+    color: #FFF;
+    border-radius: 50%;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    z-index: 9999 !important;
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.whatsapp-float {
+    background-color: #25d366;
+    bottom: 40px !important;
+}
+
+.instagram-float {
+    background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+    bottom: 110px !important;
+}
+
+.whatsapp-float:hover,
+.instagram-float:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4);
+}
+
+.whatsapp-float svg,
+.instagram-float svg {
+    width: 30px;
+    height: 30px;
+}
+
+/* ========================================
+   RESPONSIVO - TABLET (max-width: 1024px)
+   ======================================== */
+@media (max-width: 1024px) {
+    nav {
+        padding: 0 1.5rem;
+    }
+    
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+    
+    .hero p {
+        font-size: 1.1rem;
+    }
+    
+    h2 {
+        font-size: 2.2rem;
+    }
+    
+    .benefits-grid {
+        grid-template-columns: repeat(auto-fit, minmin(220px, 1fr));
+        gap: 1.5rem;
+    }
+    
+    .services-grid {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    }
+    
+    .slider-container {
+        padding: 0 55px;
+    }
+}
+
+/* ========================================
+   RESPONSIVO MOBILE
+   ======================================== */
+@media (max-width: 768px) {
+    /* Garantir largura total APENAS EM MOBILE */
+    html, body {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: hidden;
+    }
+
+    /* HEADER E NAVEGAÇÃO */
+    nav {
+        padding: 0 1rem;
+    }
+    
+    .logo-main {
+        font-size: 1.1rem;
+    }
+
+    .logo-slogan {
+        font-size: 0.7rem;
+    }
+
+    .nav-links {
+        position: fixed;
+        left: -100%;
+        top: 70px;
+        flex-direction: column;
+        background-color: var(--white);
+        width: 100%;
+        text-align: center;
+        transition: 0.3s;
+        box-shadow: 0 10px 27px rgba(0,0,0,0.05);
+        padding: 2rem 0;
+        gap: 1rem;
+        z-index: 999;
+    }
+
+    .nav-links.active {
+        left: 0;
+    }
+
+    .nav-links li {
+        margin: 0.5rem 0;
+    }
+
+    .menu-toggle {
+        display: flex;
+    }
+
+    /* HERO SECTION - MOBILE (100% WIDTH) */
+    .hero {
+        margin-top: 70px;
+        padding: 2.5rem 0.75rem;
+        width: 100%;
+    }
+
+    .hero-content {
+        flex-direction: column-reverse;
+        gap: 1.5rem;
+        padding: 0;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .hero-text {
+        text-align: center;
+        min-width: 100%;
+        width: 100%;
+    }
+
+    .hero h1 {
+        font-size: 1.6rem;
+        line-height: 1.3;
+    }
+
+    .hero p {
+        font-size: 0.95rem;
+    }
+
+    .hero-image {
+        width: 100%;
+        min-width: 100%;
+    }
+
+    .hero-image img {
+        max-width: 100%;
+        margin-top: 0;
+    }
+
+    .cta-button {
+        padding: 0.9rem 2rem;
+        font-size: 0.95rem;
+    }
+
+    /* SECTIONS - MOBILE (100% WIDTH) */
+    section {
+        padding: 2.5rem 0.75rem;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    h2 {
+        font-size: 1.7rem;
+        line-height: 1.3;
+    }
+
+    /* BENEFITS - MOBILE */
+    .benefits {
+        padding: 2.5rem 0.75rem;
+        width: 100%;
+    }
+
+    .benefits-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+        margin-top: 1.5rem;
+    }
+
+    .benefit-card {
+        padding: 1.5rem;
+    }
+
+    .benefit-icon {
+        font-size: 2.5rem;
+    }
+
+    /* ABOUT - MOBILE */
+    .about-content {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    .about-image,
+    .about-text {
+        min-width: 100%;
+    }
+
+    .certifications {
+        margin-top: 1.5rem;
+    }
+
+    .certifications h3 {
+        font-size: 1.2rem;
+    }
+
+    .certifications li {
+        font-size: 0.95rem;
+    }
+
+    /* SERVICES - MOBILE */
+    .services-intro,
+    .space-intro,
+    .before-after-intro {
+        font-size: 1rem;
+        margin-bottom: 2rem;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .service-content h3 {
+        font-size: 1rem;
+    }
+
+    .service-content p {
+        font-size: 0.9rem;
+    }
+
+    .service-price {
+        font-size: 1.1rem;
+    }
+
+    /* SLIDER - MOBILE (SEM ALTERAÇÕES) */
+    .slider-container {
+        padding: 0 40px;
+    }
+
+    .slider-btn {
+        width: 35px;
+        height: 35px;
+    }
+
+    .slider-btn svg {
+        width: 18px;
+        height: 18px;
+    }
+
+    .comparison-container {
+        flex-direction: column;
+        padding: 1rem;
+    }
+
+    .comparison-side img {
+        height: 220px;
+    }
+
+    .comparison-label {
+        font-size: 0.8rem;
+        padding: 0.4rem 0.8rem;
+    }
+
+    .slide-caption {
+        font-size: 0.95rem;
+    }
+
+    .dot {
+        width: 10px;
+        height: 10px;
+    }
+
+    .dot.active {
+        width: 25px;
+    }
+
+    /* SPACE GALLERY - MOBILE (SEM ALTERAÇÕES) */
+    .space-gallery {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .gallery-item img {
+        height: 220px;
+    }
+
+    /* CONTACT - MOBILE (SEM ALTERAÇÕES NO TEXTO) */
+    .contact-content {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .contact-info {
+        padding: 1.5rem;
+        text-align: left;
+    }
+
+    .contact-item h3 {
+        font-size: 1.1rem;
+    }
+
+    .contact-item p {
+        font-size: 0.95rem;
+    }
+
+    .map-container {
+        min-height: 250px;
+    }
+
+    .map-container iframe {
+        height: 280px;
+    }
+
+    /* FOOTER - MOBILE */
+    footer {
+        padding: 1.5rem 0.75rem;
+        font-size: 0.9rem;
+    }
+
+    /* FLOAT BUTTONS - MOBILE - FORÇAR FIXED */
+    .whatsapp-float,
+    .instagram-float {
+        position: fixed !important;
+        width: 50px !important;
+        height: 50px !important;
+        right: 15px !important;
+        z-index: 9999 !important;
+        bottom: auto !important;
+    }
+
+    .whatsapp-float {
+        bottom: 15px !important;
+    }
+
+    .instagram-float {
+        bottom: 75px !important;
+    }
+
+    .whatsapp-float svg,
+    .instagram-float svg {
+        width: 24px;
+        height: 24px;
+    }
+
+    /* Melhorar toque */
+    .service-card,
+    .benefit-card,
+    .gallery-item,
+    .btn-saiba-mais,
+    .cta-button,
+    .slider-btn,
+    .dot {
+        -webkit-tap-highlight-color: rgba(240, 201, 201, 0.3);
+    }
+
+    body {
+        font-size: 16px;
+    }
+
+    p {
+        line-height: 1.6;
+    }
+}
+
+/* ========================================
+   MOBILE PEQUENO
+   ======================================== */
+@media (max-width: 480px) {
+    .logo-main {
+        font-size: 1rem;
+    }
+
+    .logo-slogan {
+        font-size: 0.65rem;
+    }
+
+    .hero {
+        padding: 1.5rem 0.5rem;
+    }
+
+    .hero h1 {
+        font-size: 1.4rem;
+    }
+
+    .hero p {
+        font-size: 0.9rem;
+    }
+
+    section {
+        padding: 2rem 0.5rem;
+    }
+
+    h2 {
+        font-size: 1.5rem;
+    }
+
+    .benefit-card h3,
+    .service-content h3 {
+        font-size: 0.95rem;
+    }
+
+    .cta-button {
+        padding: 0.8rem 1.5rem;
+        font-size: 0.9rem;
+    }
+
+    .slider-container {
+        padding: 0 30px;
+    }
+
+    .slider-btn {
+        width: 32px;
+        height: 32px;
+    }
+
+    .comparison-side img {
+        height: 180px;
+    }
+
+    .gallery-item img {
+        height: 180px;
+    }
+
+    .contact-item h3 {
+        font-size: 1rem;
+    }
+
+    /* FLOAT BUTTONS - MOBILE PEQUENO - FORÇAR FIXED */
+    .whatsapp-float,
+    .instagram-float {
+        position: fixed !important;
+        width: 45px !important;
+        height: 45px !important;
+        right: 12px !important;
+        z-index: 9999 !important;
+        bottom: auto !important;
+    }
+
+    .whatsapp-float {
+        bottom: 12px !important;
+    }
+
+    .instagram-float {
+        bottom: 65px !important;
+    }
+
+    .whatsapp-float svg,
+    .instagram-float svg {
+        width: 22px;
+        height: 22px;
+    }
+}
+
+/* ========================================
+   CORREÇÕES FINAIS
+   ======================================== */
+
+/* Garantir que imagens não quebrem o layout */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Prevenir zoom em inputs no iOS */
+@media screen and (max-width: 768px) {
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    textarea,
+    select {
+        font-size: 16px !important;
+    }
+}
+
+/* Melhorar performance de animações em mobile */
+@media (max-width: 768px) {
+    * {
+        -webkit-transform: translateZ(0);
+        transform: translateZ(0);
+    }
+}
